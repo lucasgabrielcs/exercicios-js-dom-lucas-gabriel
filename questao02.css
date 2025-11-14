@@ -1,0 +1,11 @@
+#forma {
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    border-radius: 50%;
+}
+button {
+    margin-top: 30px;
+    margin-left: 30px;
+
+}
